@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "Thirukkural",
+    "slug": "thirukkural",
+    "scheme": "thirukkural",
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-status-bar"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

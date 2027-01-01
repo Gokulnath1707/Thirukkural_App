@@ -1,0 +1,98 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "thirukural",
+  "dataset_size": 4217153,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/Selvakumarduraipandian/Thirukural@47517a5e74fdc8ac726aaa946bf8001f8a318833/data/train-00000-of-00001.parquet": {
+      "num_bytes": 1519400,
+      "checksum": null
+    }
+  },
+  "download_size": 1519400,
+  "features": {
+    "ID": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "Adhigaram_ID": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "Paal": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Iyal": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Adhigaram": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Kural": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Transliteration": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Vilakam": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Couplet": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Chapter": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Section": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Athigaram": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Kalaingar_Urai": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Parimezhalagar_Urai": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "M_Varadharajanar": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "Solomon_Pappaiya": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 5736553,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 4217153,
+      "num_examples": 1330,
+      "dataset_name": "thirukural"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
